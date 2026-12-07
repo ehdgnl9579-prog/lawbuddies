@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-06T02:26:17.190Z",
+  "updated": "2026-12-07T02:39:41.383Z",
   "source": "대한변협 공지사항",
   "items": [
     {
       "id": 1,
+      "org": "대한변협",
+      "title": "[연수팀] 제522기 「교통사고·손해배상」 특별연수 신청안내",
+      "deadline": null,
+      "link": "https://www.koreanbar.or.kr/pages/news/view.asp?teamcode=&category=&page=1&seq=15725&types=1&searchtype=&searchstr=",
+      "created": "2026-12-07"
+    },
+    {
+      "id": 2,
+      "org": "대한변협",
+      "title": "[연수팀] 「형사사법개편에 따른 변화된 수사 실무」 특강 신청안내 [현장 강의 및 웨비나(Zoom)병행]",
+      "deadline": null,
+      "link": "https://www.koreanbar.or.kr/pages/news/view.asp?teamcode=&category=&page=1&seq=15724&types=1&searchtype=&searchstr=",
+      "created": "2026-12-07"
+    },
+    {
+      "id": 3,
       "org": "대한변협",
       "title": "[연수팀] 제521기 「보전처분」 특별연수 신청안내",
       "deadline": null,
@@ -11,7 +27,7 @@
       "created": "2026-12-01"
     },
     {
-      "id": 2,
+      "id": 4,
       "org": "대한변협",
       "title": "2027년도 대한변협 달력 수령 안내",
       "deadline": null,
@@ -19,7 +35,7 @@
       "created": "2026-11-24"
     },
     {
-      "id": 3,
+      "id": 5,
       "org": "대한변협",
       "title": "[연수팀] 제520기 「데이터3법」 특별연수 신청안내",
       "deadline": null,
@@ -27,28 +43,12 @@
       "created": "2026-11-23"
     },
     {
-      "id": 4,
+      "id": 6,
       "org": "대한변협",
       "title": "[연수팀] 제519기 「형사법」 특별연수 신청안내",
       "deadline": null,
       "link": "https://www.koreanbar.or.kr/pages/news/view.asp?teamcode=&category=&page=1&seq=15632&types=1&searchtype=&searchstr=",
       "created": "2026-11-16"
-    },
-    {
-      "id": 5,
-      "org": "대한변협",
-      "title": "[연수팀] 변호사 의무연수 제9주기(2025~2026년) 종료 예정 안내",
-      "deadline": null,
-      "link": "https://www.koreanbar.or.kr/pages/news/view.asp?teamcode=&category=&page=1&seq=15625&types=1&searchtype=&searchstr=",
-      "created": "2026-11-12"
-    },
-    {
-      "id": 6,
-      "org": "대한변협",
-      "title": "[연수팀] 제518기 「상속·신탁」 특별연수 신청안내",
-      "deadline": null,
-      "link": "https://www.koreanbar.or.kr/pages/news/view.asp?teamcode=&category=&page=1&seq=15622&types=1&searchtype=&searchstr=",
-      "created": "2026-11-09"
     }
   ]
 }
