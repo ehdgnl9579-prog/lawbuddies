@@ -1,9 +1,17 @@
 {
-  "updated": "2026-12-08T07:08:48.090Z",
+  "updated": "2026-12-09T05:54:38.663Z",
   "source": "대한변협 공지사항",
   "items": [
     {
       "id": 1,
+      "org": "대한변협",
+      "title": "[대한변협] 「2027년 제1기 Business & Legal English」 과정 신청안내",
+      "deadline": null,
+      "link": "https://www.koreanbar.or.kr/pages/news/view.asp?teamcode=&category=&page=1&seq=15727&types=1&searchtype=&searchstr=",
+      "created": "2026-12-08"
+    },
+    {
+      "id": 2,
       "org": "대한변협",
       "title": "[연수팀] 제522기 「교통사고·손해배상」 특별연수 신청안내",
       "deadline": null,
@@ -11,7 +19,7 @@
       "created": "2026-12-07"
     },
     {
-      "id": 2,
+      "id": 3,
       "org": "대한변협",
       "title": "[연수팀] 「형사사법개편에 따른 변화된 수사 실무」 특강 신청안내 [현장 강의 및 웨비나(Zoom)병행]",
       "deadline": null,
@@ -19,7 +27,7 @@
       "created": "2026-12-07"
     },
     {
-      "id": 3,
+      "id": 4,
       "org": "대한변협",
       "title": "[연수팀] 제521기 「보전처분」 특별연수 신청안내",
       "deadline": null,
@@ -27,7 +35,7 @@
       "created": "2026-12-01"
     },
     {
-      "id": 4,
+      "id": 5,
       "org": "대한변협",
       "title": "2027년도 대한변협 달력 수령 안내",
       "deadline": null,
@@ -35,20 +43,12 @@
       "created": "2026-11-24"
     },
     {
-      "id": 5,
+      "id": 6,
       "org": "대한변협",
       "title": "[연수팀] 제520기 「데이터3법」 특별연수 신청안내",
       "deadline": null,
       "link": "https://www.koreanbar.or.kr/pages/news/view.asp?teamcode=&category=&page=1&seq=15686&types=1&searchtype=&searchstr=",
       "created": "2026-11-23"
-    },
-    {
-      "id": 6,
-      "org": "대한변협",
-      "title": "[연수팀] 제519기 「형사법」 특별연수 신청안내",
-      "deadline": null,
-      "link": "https://www.koreanbar.or.kr/pages/news/view.asp?teamcode=&category=&page=1&seq=15632&types=1&searchtype=&searchstr=",
-      "created": "2026-11-16"
     }
   ]
 }
