@@ -1,574 +1,840 @@
 {
-  "generated": "2026-12-10T09:14:59.167Z",
+  "generated": "2026-12-11T10:48:21.955Z",
   "source": "naver-search-api",
   "count": 120,
   "items": [
     {
-      "cat": "법조",
-      "title": "[단독] 양창수 전 대법관 “대법원장 탄핵, 큰 위기…대통령 재판 뒤집...",
-      "source": "segye.com",
-      "link": "https://www.segye.com/newsView/20261210517854?OutUrl=naver",
-      "created": "2026-12-10T09:14:00.000Z"
-    },
-    {
-      "cat": "형사",
-      "title": "병원에 악성 리뷰를 남긴 환자에 대해 형사 고소가 가능할까?",
-      "source": "medigatenews.com",
-      "link": "https://www.medigatenews.com/news/2453953420",
-      "created": "2026-12-10T09:14:00.000Z"
-    },
-    {
-      "cat": "노동",
-      "title": "진주시, 농산물종합가공센터 중대재해 예방 교육 강화",
-      "source": "gndomin.com",
-      "link": "http://www.gndomin.com/news/articleView.html?idxno=500605",
-      "created": "2026-12-10T09:14:00.000Z"
-    },
-    {
-      "cat": "M&A",
-      "title": "두산, SK실트론 인수 '9부 능선'",
+      "cat": "금융",
+      "title": "업비트·빗썸, 비트코인 새 콜드월렛으로 옮긴다",
       "source": "fnnews.com",
-      "link": "https://www.fnnews.com/news/202612101813468989",
-      "created": "2026-12-10T09:14:00.000Z"
-    },
-    {
-      "cat": "시사",
-      "title": "[포토] 헌정사 첫 대법원장 탄핵안 가결",
-      "source": "asiatoday.co.kr",
-      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004520",
-      "created": "2026-12-10T09:14:00.000Z"
-    },
-    {
-      "cat": "시사",
-      "title": "AI 커닝·대리시험 적발되면 수능 10년 응시 제한…국회 본회의 통과",
-      "source": "biz.heraldcorp.com",
-      "link": "https://biz.heraldcorp.com/article/10966019?ref=naver",
-      "created": "2026-12-10T09:14:00.000Z"
-    },
-    {
-      "cat": "시사",
-      "title": "[속보] 조희대 대법원장 탄핵소추안 국회 통과…180표 중 찬성 169표",
-      "source": "cbci.co.kr",
-      "link": "https://www.cbci.co.kr/news/articleView.html?idxno=635246",
-      "created": "2026-12-10T09:14:00.000Z"
-    },
-    {
-      "cat": "시사",
-      "title": "헌정사 첫 대법원장 탄핵(종합)",
-      "source": "newstomato.com",
-      "link": "http://www.newstomato.com/ReadNews.aspx?no=1323752&inflow=N",
-      "created": "2026-12-10T09:14:00.000Z"
-    },
-    {
-      "cat": "시사",
-      "title": "남종섭 경기도의회 의장, '지방의회법 후속 정비' 건의",
-      "source": "obsnews.co.kr",
-      "link": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546703",
-      "created": "2026-12-10T09:14:00.000Z"
-    },
-    {
-      "cat": "시사",
-      "title": "조희대 탄핵안 가결…초유의 대법원장 직무 정지",
-      "source": "news.tf.co.kr",
-      "link": "https://news.tf.co.kr/read/ptoday/2399760.htm",
-      "created": "2026-12-10T09:14:00.000Z"
-    },
-    {
-      "cat": "시사",
-      "title": "헌정사 첫 대법원장 탄핵소추안 가결...조희대 직무정지된다",
-      "source": "kbmaeil.com",
-      "link": "https://www.kbmaeil.com/article/20261210500696",
-      "created": "2026-12-10T09:14:00.000Z"
+      "link": "https://www.fnnews.com/news/202612111839401747",
+      "created": "2026-12-11T10:46:00.000Z"
     },
     {
       "cat": "법조",
-      "title": "[Q&A] 조희대 없는 대법원…'천대엽 대행' 체제, 무엇이 달라지나",
-      "source": "sisajournal.com",
-      "link": "https://www.sisajournal.com/news/articleView.html?idxno=397171",
-      "created": "2026-12-10T09:13:00.000Z"
-    },
-    {
-      "cat": "법조",
-      "title": "[대법원장 탄핵] 與 초유의 탄핵 강행에 野 보이콧 맞불…정국 '시계제...",
-      "source": "news1.kr",
-      "link": "https://www.news1.kr/politics/assembly/6382796",
-      "created": "2026-12-10T09:13:00.000Z"
-    },
-    {
-      "cat": "법조",
-      "title": "조희대 정년까지 177일…헌재 결정 늦으면 '심판 없는 파면'",
-      "source": "sidae.com",
-      "link": "https://www.sidae.com/article/2026121013213777068",
-      "created": "2026-12-10T09:13:00.000Z"
-    },
-    {
-      "cat": "시사",
-      "title": "與 조희대 탄핵 강행에 野 장외로…여야 대치 격화에 연말 정국 급랭",
-      "source": "newsis.com",
-      "link": "https://www.newsis.com/view/NISX20261210_0003904199",
-      "created": "2026-12-10T09:13:00.000Z"
-    },
-    {
-      "cat": "법조",
-      "title": "헌정사 첫 대법원장 탄핵…1년7개월간 무슨 일 있었나",
-      "source": "kukinews.com",
-      "link": "https://www.kukinews.com/article/view/kuk202612100094?mtm_campaign=naver",
-      "created": "2026-12-10T09:12:00.000Z"
-    },
-    {
-      "cat": "법조",
-      "title": "대법원 전원합의체 재판장 공석…'尹사건'도 차질 전망[조희대 탄핵안 ...",
-      "source": "newsis.com",
-      "link": "https://www.newsis.com/view/NISX20261210_0003903716",
-      "created": "2026-12-10T09:12:00.000Z"
-    },
-    {
-      "cat": "법조",
-      "title": "조희대 운명 가를 6표…중도 성향 헌법재판관에 쏠린 눈",
-      "source": "sidae.com",
-      "link": "https://www.sidae.com/article/2026121014201876110",
-      "created": "2026-12-10T09:12:00.000Z"
-    },
-    {
-      "cat": "법조",
-      "title": "헌정사상 첫 대법원장 탄핵심판 돌입…曺 퇴임시 각하될 수도",
-      "source": "ajunews.com",
-      "link": "https://www.ajunews.com/view/20261210134107004",
-      "created": "2026-12-10T09:12:00.000Z"
-    },
-    {
-      "cat": "법조",
-      "title": "조희대 대법원장 헌재 심판대 선다..헌정사 첫 사례",
-      "source": "4th.kr",
-      "link": "http://www.4th.kr/news/articleView.html?idxno=2123930",
-      "created": "2026-12-10T09:12:00.000Z"
-    },
-    {
-      "cat": "금융",
-      "title": "한미 금리차 다시 1%p 확대.. 한은, 내년 1~2회 인상 무게 [美연준 0.25%P...",
-      "source": "fnnews.com",
-      "link": "https://www.fnnews.com/news/202612101811148101",
-      "created": "2026-12-10T09:12:00.000Z"
-    },
-    {
-      "cat": "금융",
-      "title": "美 두 번 올린다는데…'고물가·고성장' 한은 내년 금리 전망은?",
-      "source": "biz.sbs.co.kr",
-      "link": "https://biz.sbs.co.kr/article_hub/20000352052?division=NAVER",
-      "created": "2026-12-10T09:12:00.000Z"
+      "title": "조희대 탄핵에 NYT “사법부 경력 사실상 마감”…李 선거법 판결은 ‘...",
+      "source": "kyeonggi.com",
+      "link": "https://www.kyeonggi.com/article/20261211580526",
+      "created": "2026-12-11T10:45:00.000Z"
     },
     {
       "cat": "형사",
-      "title": "장주영 검찰미래위원장 \"연내 일부라도 권고안 내겠다\"(종합)",
-      "source": "news.tf.co.kr",
-      "link": "https://news.tf.co.kr/read/life/2399751.htm",
-      "created": "2026-12-10T09:12:00.000Z"
+      "title": "술 취해 10대 여성 다리 아래로 떨어뜨린 20대 남성 구속…살인미수 혐...",
+      "source": "동아일보",
+      "link": "https://www.donga.com/news/Society/article/all/20261211/135186994/1",
+      "created": "2026-12-11T10:44:00.000Z"
     },
     {
       "cat": "형사",
-      "title": "항소심 '폐인증부표 회수비용' 사기죄 적용 논란…어민 반발",
-      "source": "gndomin.com",
-      "link": "http://www.gndomin.com/news/articleView.html?idxno=500516",
-      "created": "2026-12-10T09:12:00.000Z"
-    },
-    {
-      "cat": "시사",
-      "title": "조희대 대법원장 탄핵소추안 가결",
-      "source": "news1.kr",
-      "link": "https://www.news1.kr/photos/8258185",
-      "created": "2026-12-10T09:12:00.000Z"
-    },
-    {
-      "cat": "시사",
-      "title": "의장실 앞에서 규탄대회 갖는 국민의힘",
-      "source": "gukjenews.com",
-      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778588",
-      "created": "2026-12-10T09:12:00.000Z"
-    },
-    {
-      "cat": "시사",
-      "title": "국회 본회의, '대법원장(조희대) 탄핵소추안' 무기명투표",
-      "source": "dailian.co.kr",
-      "link": "https://www.dailian.co.kr/news/view/1725957/?sc=Naver",
-      "created": "2026-12-10T09:12:00.000Z"
-    },
-    {
-      "cat": "법조",
-      "title": "曺 파면보다 '직무정지' 실익.. 대법관 인선 주도권 노린 듯 [조희대 탄...",
-      "source": "fnnews.com",
-      "link": "https://www.fnnews.com/news/202612101809525275",
-      "created": "2026-12-10T09:11:00.000Z"
-    },
-    {
-      "cat": "법조",
-      "title": "[대법원장 탄핵] 與, 조희대와 질긴 악연 끝에 탄핵소추…결과 따라 후...",
-      "source": "news1.kr",
-      "link": "https://www.news1.kr/politics/assembly/6382854",
-      "created": "2026-12-10T09:11:00.000Z"
-    },
-    {
-      "cat": "법조",
-      "title": "탄핵찬성 169표...'대법원장 탄핵' 국회 의결",
-      "source": "fnnews.com",
-      "link": "https://www.fnnews.com/news/202612101355069879",
-      "created": "2026-12-10T09:11:00.000Z"
-    },
-    {
-      "cat": "M&A",
-      "title": "DL케미칼, PE사업 9017억 현물출자…여수 3사 통합 속도",
-      "source": "bloter.net",
-      "link": "https://www.bloter.net/news/articleView.html?idxno=681027",
-      "created": "2026-12-10T09:11:00.000Z"
-    },
-    {
-      "cat": "금융",
-      "title": "AMRO, 내년 韓성장률 4.0% 전망…\"AI 성과, 소득·고용으로 확산해야\"",
-      "source": "newsian.co.kr",
-      "link": "https://www.newsian.co.kr/news/articleView.html?idxno=103009",
-      "created": "2026-12-10T09:10:00.000Z"
-    },
-    {
-      "cat": "형사",
-      "title": "조희대 탄핵심판에 거세지는 '판심'…연판장·집단사표 재현될까",
-      "source": "연합뉴스",
-      "link": "https://www.yna.co.kr/view/AKR20261210121600004?input=1195m",
-      "created": "2026-12-10T09:10:00.000Z"
-    },
-    {
-      "cat": "형사",
-      "title": "허경영 징역 18년 구형…영적 능력 내세워 신도 돈 받고 추행 혐의",
-      "source": "jnilbo.com",
-      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092218",
-      "created": "2026-12-10T09:10:00.000Z"
-    },
-    {
-      "cat": "M&A",
-      "title": "여수 석화 1호 재편 첫발…롯데·한화·DL, 여천NCC 통합 계약 의결",
-      "source": "inews24.com",
-      "link": "http://www.inews24.com/view/2036222",
-      "created": "2026-12-10T09:09:00.000Z"
-    },
-    {
-      "cat": "M&A",
-      "title": "여수산단 첫 석화 사업재편 돌입…롯데·한화·DL 통합법인 출범",
-      "source": "news1.kr",
-      "link": "https://www.news1.kr/industry/general-industry/6383137",
-      "created": "2026-12-10T09:09:00.000Z"
-    },
-    {
-      "cat": "금융",
-      "title": "금융당국, 중소 금융사 보안 지원 3단계로…전자금융업체 집중 관리",
-      "source": "ajunews.com",
-      "link": "https://www.ajunews.com/view/20261210165544970",
-      "created": "2026-12-10T09:08:00.000Z"
-    },
-    {
-      "cat": "금융",
-      "title": "[현장] 영풍 \"내부 자료로 배임 규명\" vs 고려아연 \"적법 경영·검증된 ...",
-      "source": "ebn.co.kr",
-      "link": "https://www.ebn.co.kr/news/articleView.html?idxno=1734370",
-      "created": "2026-12-10T09:08:00.000Z"
-    },
-    {
-      "cat": "금융",
-      "title": "25억 초과 주담대 위험가중치 4배로...기존 잔액까지 조인다",
-      "source": "womentimes.co.kr",
-      "link": "https://www.womentimes.co.kr/news/articleView.html?idxno=108722",
-      "created": "2026-12-10T09:08:00.000Z"
-    },
-    {
-      "cat": "공정거래",
-      "title": "세대교체로 새판 짠 NH證… 내년 성적표가 쇄신 성패 가른다",
-      "source": "asiatoday.co.kr",
-      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261211010004514",
-      "created": "2026-12-10T09:06:00.000Z"
-    },
-    {
-      "cat": "형사",
-      "title": "선관위 특검, '개표 상황표 위조' 경기 광주선관위 공무원 구속기소",
-      "source": "dailian.co.kr",
-      "link": "https://www.dailian.co.kr/news/view/1725944/?sc=Naver",
-      "created": "2026-12-10T09:06:00.000Z"
-    },
-    {
-      "cat": "금융",
-      "title": "대한항공, 군용기 사업라인 확장…3개 사업 매출 2.5조 관측",
-      "source": "bloter.net",
-      "link": "https://www.bloter.net/news/articleView.html?idxno=680993",
-      "created": "2026-12-10T09:05:00.000Z"
-    },
-    {
-      "cat": "금융",
-      "title": "올해 가계대출 48.3조 증가…이미 2년치 연간 넘어",
-      "source": "ggilbo.com",
-      "link": "https://www.ggilbo.com/news/articleView.html?idxno=1198837",
-      "created": "2026-12-10T09:04:00.000Z"
-    },
-    {
-      "cat": "노동",
-      "title": "견미령 부산시의원, 소규모 사업장 공동 휴게시설 지원 촉구",
-      "source": "ikld.kr",
-      "link": "http://www.ikld.kr/news/articleView.html?idxno=345753",
-      "created": "2026-12-10T09:04:00.000Z"
-    },
-    {
-      "cat": "IP·개인정보",
-      "title": "지식재산처, 'K-브랜드' 해외 위조 단속과 AI 특허경보로 보호 총력…내...",
-      "source": "bizwnews.com",
-      "link": "http://www.bizwnews.com/news/articleView.html?idxno=154737",
-      "created": "2026-12-10T09:04:00.000Z"
-    },
-    {
-      "cat": "형사",
-      "title": "[단독] 중수청, 조작기소 특검에 최소 30명 파견",
+      "title": "10대 여성 다리 아래로 던진 20대 남성 구속…“도주 우려”",
       "source": "중앙일보",
-      "link": "https://www.joongang.co.kr/article/25486476",
-      "created": "2026-12-10T09:03:00.000Z"
+      "link": "https://www.joongang.co.kr/article/25486829",
+      "created": "2026-12-11T10:44:00.000Z"
     },
     {
-      "cat": "공정거래",
-      "title": "상권 경쟁서 입점 공방까지…무신사·올리브영 시장지배력 논란 재점화",
-      "source": "asiatoday.co.kr",
-      "link": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004421",
-      "created": "2026-12-10T09:02:00.000Z"
+      "cat": "법조",
+      "title": "'曺탄핵' 찬반 토론…한동훈 \"李판결보복\" 김형연 \"대선 전 정권찬탈 시...",
+      "source": "newsis.com",
+      "link": "https://www.newsis.com/view/NISX20261211_0003906088",
+      "created": "2026-12-11T10:42:00.000Z"
     },
     {
-      "cat": "공정거래",
-      "title": "“해외서도 ‘올영 순위’부터 묻는데…” 무신사·올리브영 공방에 가...",
+      "cat": "법조",
+      "title": "던킨 가맹점주, 차액가맹금 반환 소송 1심 패소",
       "source": "mydaily.co.kr",
-      "link": "https://www.mydaily.co.kr/page/view/2026121017565215630",
-      "created": "2026-12-10T09:02:00.000Z"
+      "link": "https://www.mydaily.co.kr/page/view/2026121119411615696",
+      "created": "2026-12-11T10:42:00.000Z"
+    },
+    {
+      "cat": "법조",
+      "title": "대법, 14일 이상민 전 행안부 장관 내란 사건 상고심 생중계",
+      "source": "news.sbs.co.kr",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889431&plink=ORI&cooper=NAVER",
+      "created": "2026-12-11T10:41:00.000Z"
+    },
+    {
+      "cat": "법조",
+      "title": "태안군청 정문 봉쇄시위 3인, 1심서 집행유예 선고",
+      "source": "ohmynews.com",
+      "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293640&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+      "created": "2026-12-11T10:41:00.000Z"
     },
     {
       "cat": "형사",
-      "title": "[기술 보안망 지키기 총력] [단독] 中 반도체 추격에…정부 '폐웨이퍼'까...",
-      "source": "ajunews.com",
-      "link": "https://www.ajunews.com/view/20261210150609485",
-      "created": "2026-12-10T09:02:00.000Z"
-    },
-    {
-      "cat": "M&A",
-      "title": "금산 인삼헬스케어특구 전국 169곳 중 상위 5.3% ‘탁월’",
-      "source": "breaknews.com",
-      "link": "http://www.breaknews.com/1258758",
-      "created": "2026-12-10T09:02:00.000Z"
-    },
-    {
-      "cat": "M&A",
-      "title": "웹케시·PFCT, 금융 AI 에이전트 솔루션 공동 사업 협약",
-      "source": "gukjenews.com",
-      "link": "https://www.gukjenews.com/news/articleView.html?idxno=3778559",
-      "created": "2026-12-10T09:02:00.000Z"
-    },
-    {
-      "cat": "M&A",
-      "title": "호반 견제 나선 조원태…'경영 자신감' 통합 대한항공 청사진 제시",
-      "source": "mediapen.com",
-      "link": "https://www.mediapen.com/news/view/1143978",
-      "created": "2026-12-10T09:02:00.000Z"
-    },
-    {
-      "cat": "IP·개인정보",
-      "title": "[기술 보안망 지키기 총력] 공격받는 韓 산업…5년간 해외 기술유출 107...",
-      "source": "ajunews.com",
-      "link": "https://www.ajunews.com/view/20261210142348243",
-      "created": "2026-12-10T09:02:00.000Z"
-    },
-    {
-      "cat": "금융",
-      "title": "‘요식 간담회·위헌’ 논란…가상자산거래소 지분 제한에 “헐값 몰수...",
-      "source": "조선일보",
-      "link": "https://www.chosun.com/economy/tech_it/2026/12/11/HRA46YGIEJFUHJJLYFTKOWO6XE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
-      "created": "2026-12-10T09:01:00.000Z"
-    },
-    {
-      "cat": "금융",
-      "title": "서울 집값 낙폭 더 커지고…‘준강남’ 분당·과천도 하락 전환",
-      "source": "sedaily.com",
-      "link": "https://www.sedaily.com/article/20125355?ref=naver",
-      "created": "2026-12-10T09:01:00.000Z"
-    },
-    {
-      "cat": "M&A",
-      "title": "한진칼 지분경쟁에 입 연 조원태…\"꿈꾸는 사람 있고, 준비된 사람 있다...",
-      "source": "fnnews.com",
-      "link": "https://www.fnnews.com/news/202612101527200574",
-      "created": "2026-12-10T09:01:00.000Z"
-    },
-    {
-      "cat": "금융",
-      "title": "전자금융·온라인투자업체 40곳서 침해사고 : 금융위 미등록 IP 차단·이...",
-      "source": "huffingtonpost.kr",
-      "link": "https://www.huffingtonpost.kr/article/262839",
-      "created": "2026-12-10T09:00:00.000Z"
-    },
-    {
-      "cat": "형사",
-      "title": "인천항 민·관·정, 배후단지 제도개선·항만공사 통합 공동 대응",
-      "source": "kihoilbo.co.kr",
-      "link": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043816",
-      "created": "2026-12-10T09:00:00.000Z"
-    },
-    {
-      "cat": "형사",
-      "title": "'명예훼손' 김세의 보석 유지…법원 \"지금 단계서 영장 발부 안 해\"",
-      "source": "news1.kr",
-      "link": "https://www.news1.kr/society/court-prosecution/6383132",
-      "created": "2026-12-10T09:00:00.000Z"
-    },
-    {
-      "cat": "노동",
-      "title": "배달의민족, 라이더 도로안전 점검단 표창…위험요인 9653건 제보",
-      "source": "joongangenews.com",
-      "link": "https://www.joongangenews.com/news/articleView.html?idxno=570276",
-      "created": "2026-12-10T09:00:00.000Z"
-    },
-    {
-      "cat": "M&A",
-      "title": "조원태 한진그룹 회장 “대한항공은 준비된 사람, 호반은 꿈꾸는 사람에...",
-      "source": "biz.newdaily.co.kr",
-      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/10/2026121050297.html",
-      "created": "2026-12-10T09:00:00.000Z"
-    },
-    {
-      "cat": "M&A",
-      "title": "조원태 \"어느 항공사에도 뒤처지지 않을 것\"…통합 대한항공 청사진 공...",
-      "source": "daily.hankooki.com",
-      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434303",
-      "created": "2026-12-10T09:00:00.000Z"
-    },
-    {
-      "cat": "M&A",
-      "title": "합병 D-7, 조원태 “꿈꾸는 사람 있고 준비된 사람 있다”",
-      "source": "중앙일보",
-      "link": "https://www.joongang.co.kr/article/25486473",
-      "created": "2026-12-10T09:00:00.000Z"
-    },
-    {
-      "cat": "M&A",
-      "title": "조원태 회장 “합병 과정, 위기 아닌 순간 없었어”…6년 진통 끝 통합...",
-      "source": "ddaily.co.kr",
-      "link": "https://www.ddaily.co.kr/page/view/2026120919085477763",
-      "created": "2026-12-10T09:00:00.000Z"
-    },
-    {
-      "cat": "금융",
-      "title": "국민성장펀드, 내년 40조원 푼다...14대 첨단산업 확대·3차 프로젝트 가...",
-      "source": "ntoday.co.kr",
-      "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131568",
-      "created": "2026-12-10T08:56:00.000Z"
-    },
-    {
-      "cat": "노동",
-      "title": "진주시, 4분기 산업안전보건위원회 정기회의 가져",
-      "source": "newsgn.com",
-      "link": "https://www.newsgn.com/news/articleView.html?idxno=591394",
-      "created": "2026-12-10T08:56:00.000Z"
-    },
-    {
-      "cat": "노동",
-      "title": "부영그룹, 전국 5개 현장 동절기 안전보건 특별점검…114개 항목 살핀다",
-      "source": "wikileaks-kr.org",
-      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196135",
-      "created": "2026-12-10T08:56:00.000Z"
-    },
-    {
-      "cat": "공정거래",
-      "title": "매출·규모 따라 대리점 상품 공급 차등…공정위, 아디다스코리아에 과...",
-      "source": "mdtoday.co.kr",
-      "link": "https://www.mdtoday.co.kr/news/articleView.html?idxno=630854",
-      "created": "2026-12-10T08:54:00.000Z"
-    },
-    {
-      "cat": "형사",
-      "title": "'김수현 명예훼손' 김세의 불구속 재판 유지‥\"구속 사유 소명 안 돼\"",
-      "source": "imnews.imbc.com",
-      "link": "https://imnews.imbc.com/news/2026/society/article/6872472_36918.html",
-      "created": "2026-12-10T08:54:00.000Z"
+      "title": "\"장난으로\" 10대 여성 다리 아래로 던진 20대 남성 구속",
+      "source": "view.asiae.co.kr",
+      "link": "https://view.asiae.co.kr/article/2026121119405908556",
+      "created": "2026-12-11T10:41:00.000Z"
     },
     {
       "cat": "시사",
-      "title": "행정수도 기능 확대 반영 미래 교통체계 구축한다",
-      "source": "inews365.com",
-      "link": "https://www.inews365.com/news/article.html?no=947396",
-      "created": "2026-12-10T08:54:00.000Z"
+      "title": "건보공단 특사경법 법사위 통과…의협 천막농성·총궐기로 본회의 저지...",
+      "source": "medicalworldnews.co.kr",
+      "link": "https://medicalworldnews.co.kr/news/view.php?idx=1510978953",
+      "created": "2026-12-11T10:40:00.000Z"
+    },
+    {
+      "cat": "시사",
+      "title": "여야, 대법원장 탄핵소추 다음날 서로에 '법적 대응' 카드 꺼내",
+      "source": "ajunews.com",
+      "link": "https://www.ajunews.com/view/20261211185951723",
+      "created": "2026-12-11T10:38:00.000Z"
+    },
+    {
+      "cat": "시사",
+      "title": "강유정 인청서 스쿨존 위반·전별금 논란…대법원장 탄핵 공방도(종합)",
+      "source": "news.tf.co.kr",
+      "link": "https://news.tf.co.kr/read/ptoday/2400255.htm",
+      "created": "2026-12-11T10:37:00.000Z"
     },
     {
       "cat": "형사",
-      "title": "풀려나자마자 방송 켠 김세의…'쯔양 명예훼손' 재구속 피했다",
-      "source": "wowtv.co.kr",
-      "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612100190&t=NN",
-      "created": "2026-12-10T08:53:00.000Z"
+      "title": "10대女 다리 아래로 던진 20대男 구속…法 \"도주 우려\"",
+      "source": "fnnews.com",
+      "link": "https://www.fnnews.com/news/202612111817449579",
+      "created": "2026-12-11T10:34:00.000Z"
+    },
+    {
+      "cat": "시사",
+      "title": "'曺탄핵 본회의 충돌' 후폭풍…여야, 상호 고발전 예고(종합)",
+      "source": "이데일리",
+      "link": "https://www.edaily.co.kr/News/Read?newsId=04004886645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "created": "2026-12-11T10:34:00.000Z"
+    },
+    {
+      "cat": "형사",
+      "title": "[이슈5] 10대 여성 다리 밑으로 던지고 \"장난으로\"…20대 남성 구속 外",
+      "source": "yonhapnewstv.co.kr",
+      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211193203yQq",
+      "created": "2026-12-11T10:33:00.000Z"
+    },
+    {
+      "cat": "법조",
+      "title": "한동훈 \"이재명 판결 보복\" vs 김형연 \"조희대, 쿠데타 부역\"",
+      "source": "news1.kr",
+      "link": "https://www.news1.kr/politics/assembly/6384509",
+      "created": "2026-12-11T10:31:00.000Z"
+    },
+    {
+      "cat": "법조",
+      "title": "SKY 포함 15개大 대표 “曺탄핵 규탄, 전국 차원 공동행동 계획”",
+      "source": "동아일보",
+      "link": "https://www.donga.com/news/Society/article/all/20261211/135186728/1",
+      "created": "2026-12-11T10:29:00.000Z"
+    },
+    {
+      "cat": "형사",
+      "title": "10대女 다리에서 던져놓고 “장난”…20대男, 결국 구속",
+      "source": "munhwa.com",
+      "link": "https://www.munhwa.com/article/11638134?ref=naver",
+      "created": "2026-12-11T10:29:00.000Z"
+    },
+    {
+      "cat": "금융",
+      "title": "현대차증권, 기관주의 및 과징금·과태료 17억...임직원 16명 제재",
+      "source": "dailybrief.co.kr",
+      "link": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7575",
+      "created": "2026-12-11T10:28:00.000Z"
+    },
+    {
+      "cat": "금융",
+      "title": "[단독] 바스티언운용, 무인가 사모사채 수수료 15억 '기관주의' 제재",
+      "source": "dailybrief.co.kr",
+      "link": "https://www.dailybrief.co.kr/news/articleView.html?idxno=7576",
+      "created": "2026-12-11T10:27:00.000Z"
+    },
+    {
+      "cat": "시사",
+      "title": "국회의장실 \"의원 밟고 갔다는 건 허위 주장‥강력 유감\"",
+      "source": "imnews.imbc.com",
+      "link": "https://imnews.imbc.com/news/2026/politics/article/6872807_36911.html",
+      "created": "2026-12-11T10:27:00.000Z"
     },
     {
       "cat": "노동",
-      "title": "현대·태영건설, 올해 사망 사고 3명씩…내년부턴 영업이익 5% 과징금",
-      "source": "straightnews.co.kr",
-      "link": "https://www.straightnews.co.kr/news/articleView.html?idxno=317444",
-      "created": "2026-12-10T08:52:00.000Z"
+      "title": "인요한 대신 이재정 선출…적십자사 1년여 수장 공백 끝나나",
+      "source": "이데일리",
+      "link": "https://www.edaily.co.kr/News/Read?newsId=03995046645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "created": "2026-12-11T10:25:00.000Z"
     },
     {
-      "cat": "공정거래",
-      "title": "[단독]약손명가, 173억 손배소 제기한 가맹점주 측 5명 고소",
+      "cat": "금융",
+      "title": "업비트·빗썸, 새 콜드월렛 주소로 비트코인 이전…“보안 강화”",
+      "source": "news.kbs.co.kr",
+      "link": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736636&ref=A",
+      "created": "2026-12-11T10:24:00.000Z"
+    },
+    {
+      "cat": "금융",
+      "title": "'홈플러스 사태' 사건심의위 17일 개최…MBK 경영진 기소 여부 논의",
+      "source": "m-i.kr",
+      "link": "https://www.m-i.kr/news/articleView.html?idxno=2030191",
+      "created": "2026-12-11T10:24:00.000Z"
+    },
+    {
+      "cat": "시사",
+      "title": "김석기 \"대법원장 탄핵, 국격 훼손\" 노종면 \"국격 추락은 尹내란\"…청문...",
+      "source": "mediatoday.co.kr",
+      "link": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339093",
+      "created": "2026-12-11T10:23:00.000Z"
+    },
+    {
+      "cat": "법조",
+      "title": "[단독] 전직 변협·여변 회장도 나섰다 … '曺 탄핵심판' 국민 대리인단...",
+      "source": "newdaily.co.kr",
+      "link": "https://www.newdaily.co.kr/site/data/html/2026/12/11/2026121150291.html",
+      "created": "2026-12-11T10:22:00.000Z"
+    },
+    {
+      "cat": "법조",
+      "title": "김형연 “李대통령 무죄 선고했으면 탄핵 안 했을 것” 한동훈 “본질이...",
+      "source": "munhwa.com",
+      "link": "https://www.munhwa.com/article/11638133?ref=naver",
+      "created": "2026-12-11T10:22:00.000Z"
+    },
+    {
+      "cat": "법조",
+      "title": "김형연-한동훈, 조희대 탄핵 격돌…“친위 쿠데타 부역” “어불성설”",
+      "source": "한겨레",
+      "link": "https://www.hani.co.kr/arti/politics/assembly/1291683.html",
+      "created": "2026-12-11T10:22:00.000Z"
+    },
+    {
+      "cat": "시사",
+      "title": "이정만 국힘 천안을 당협위원장 \"민주당이 민주주의 죽였다\"…천안 민주...",
+      "source": "chungnamilbo.co.kr",
+      "link": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926342",
+      "created": "2026-12-11T10:22:00.000Z"
+    },
+    {
+      "cat": "법조",
+      "title": "與 \"조희대, 尹 판박이\"…헌재에 신속 판결 촉구",
+      "source": "yonhapnewstv.co.kr",
+      "link": "http://www.yonhapnewstv.co.kr/news/MYH20261211191931mNP",
+      "created": "2026-12-11T10:20:00.000Z"
+    },
+    {
+      "cat": "법조",
+      "title": "대법원장 탄핵소추에 주요 대학 전국 공동행동 구성하기로(종합)",
+      "source": "newsis.com",
+      "link": "https://www.newsis.com/view/NISX20261211_0003906104",
+      "created": "2026-12-11T10:20:00.000Z"
+    },
+    {
+      "cat": "형사",
+      "title": "위증 혐의 이화영 전 지사, 항소심서도 혐의 전면 부인",
+      "source": "kyeongin.com",
+      "link": "https://www.kyeongin.com/article/1776519",
+      "created": "2026-12-11T10:20:00.000Z"
+    },
+    {
+      "cat": "시사",
+      "title": "이재명 지지율 35% 취임 후 최저…한준호·조희대 겹악재",
+      "source": "4th.kr",
+      "link": "http://www.4th.kr/news/articleView.html?idxno=2124031",
+      "created": "2026-12-11T10:20:00.000Z"
+    },
+    {
+      "cat": "시사",
+      "title": "“조폭 의장 사퇴하라”…헌재 앞 대규모 시위",
+      "source": "ichannela.com",
+      "link": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000564136",
+      "created": "2026-12-11T10:19:00.000Z"
+    },
+    {
+      "cat": "금융",
+      "title": "공소청, 17일 ‘홈플러스 사태’ 외부 전문가 심의⋯MBK 기소 여부 판단",
+      "source": "etoday.co.kr",
+      "link": "https://www.etoday.co.kr/news/view/2659987",
+      "created": "2026-12-11T10:16:00.000Z"
+    },
+    {
+      "cat": "형사",
+      "title": "[속보] \"장난으로\" 10대 여성 다리 밑으로 던진 20대男 구속…법원 \"도주...",
+      "source": "imaeil.com",
+      "link": "https://www.imaeil.com/page/view/2026121118505726665",
+      "created": "2026-12-11T10:12:00.000Z"
+    },
+    {
+      "cat": "형사",
+      "title": "[속보] 10대 여성 다리 아래로 던지곤 “장난이었다”…20대 남성 구속",
+      "source": "seoul.co.kr",
+      "link": "https://www.seoul.co.kr/news/society/2026/12/11/20261211500303?wlog_tag3=naver",
+      "created": "2026-12-11T10:10:00.000Z"
+    },
+    {
+      "cat": "금융",
+      "title": "업비트·빗썸, 비트코인 공개키 노출안된 새 콜드월렛 주소로 이전",
+      "source": "livebiz.today",
+      "link": "https://www.livebiz.today/news/articleView.html?idxno=207540",
+      "created": "2026-12-11T10:08:00.000Z"
+    },
+    {
+      "cat": "형사",
+      "title": "법원, LIG D&A 뇌물 혐의 방위사업청 공무원 보석 심문",
+      "source": "newsis.com",
+      "link": "https://www.newsis.com/view/NISX20261211_0003906030",
+      "created": "2026-12-11T10:08:00.000Z"
+    },
+    {
+      "cat": "금융",
+      "title": "[증권가H] 예탁원 \"해킹으로 주주 63명 정보 유출\" 등",
+      "source": "hansbiz.co.kr",
+      "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893305",
+      "created": "2026-12-11T10:06:00.000Z"
+    },
+    {
+      "cat": "M&A",
+      "title": "두산家 5세 박상수·박상우 상무 승진…신사업 발굴 힘 싣는다",
+      "source": "ntoday.co.kr",
+      "link": "https://www.ntoday.co.kr/news/articleView.html?idxno=131624",
+      "created": "2026-12-11T10:06:00.000Z"
+    },
+    {
+      "cat": "금융",
+      "title": "홈플러스 사태 사건심의위 17일 개최…MBK경영진 기소 여부 논의",
+      "source": "seoul.co.kr",
+      "link": "https://www.seoul.co.kr/news/society/2026/12/11/20261211500302?wlog_tag3=naver",
+      "created": "2026-12-11T10:04:00.000Z"
+    },
+    {
+      "cat": "금융",
+      "title": "공소청, '홈플러스 사태' 사건심의위 다음주 개최…MBK 경영진 기소 여...",
+      "source": "newsis.com",
+      "link": "https://www.newsis.com/view/NISX20261211_0003906095",
+      "created": "2026-12-11T10:03:00.000Z"
+    },
+    {
+      "cat": "금융",
+      "title": "'홈플러스 사태' 사건심의위 17일 개최…MBK 경영진 기소 여부 논의",
+      "source": "news.sbs.co.kr",
+      "link": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008889412&plink=ORI&cooper=NAVER",
+      "created": "2026-12-11T10:02:00.000Z"
+    },
+    {
+      "cat": "형사",
+      "title": "“장난”이라며 10대 여성 다리 아래로 밀친 20대 남성 구속…법원 “도...",
+      "source": "경향신문",
+      "link": "https://www.khan.co.kr/article/202612111902001",
+      "created": "2026-12-11T10:02:00.000Z"
+    },
+    {
+      "cat": "M&A",
+      "title": "안다자산운용 \"경영권은 정관 아닌 주주의 신뢰로 지켜야\" [오스코텍 경...",
+      "source": "biz.newdaily.co.kr",
+      "link": "https://biz.newdaily.co.kr/site/data/html/2026/12/11/2026121150289.html",
+      "created": "2026-12-11T10:02:00.000Z"
+    },
+    {
+      "cat": "형사",
+      "title": "구로구서 10대 여성 다리 아래로 던지고 “장난”…20대 남성 구속",
+      "source": "kmib.co.kr",
+      "link": "https://www.kmib.co.kr/article/20261211500554",
+      "created": "2026-12-11T09:59:00.000Z"
+    },
+    {
+      "cat": "노동",
+      "title": "적십자사 제32대 회장에 이재정 前 통일부 장관 선출",
+      "source": "kukinews.com",
+      "link": "https://www.kukinews.com/article/view/kuk202612110178?mtm_campaign=naver",
+      "created": "2026-12-11T09:58:00.000Z"
+    },
+    {
+      "cat": "노동",
+      "title": "이병헌 5극3특위원장, 기업 투자 위한 더 많은 지원 강조…금융이 ‘핵...",
+      "source": "viva100.com",
+      "link": "https://www.viva100.com/article/20261211500729",
+      "created": "2026-12-11T09:58:00.000Z"
+    },
+    {
+      "cat": "M&A",
+      "title": "지역난방공사, 지역사회공헌 인정제 2년 연속 S등급 획득",
+      "source": "daily.hankooki.com",
+      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434878",
+      "created": "2026-12-11T09:58:00.000Z"
+    },
+    {
+      "cat": "금융",
+      "title": "공소청, ‘홈플러스 사태’ MBK 사건심의위 17일 개최… 기소 여부 논의",
+      "source": "조선일보",
+      "link": "https://biz.chosun.com/topics/law_firm/2026/12/11/5UYPAOLPSBBSPEKWLIFDI7N3KM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "created": "2026-12-11T09:57:00.000Z"
+    },
+    {
+      "cat": "IP·개인정보",
+      "title": "취약점 공개 하루 만에 AI 해킹…\"패치 빨리한 기업, 과징금 깎아줘야\"",
+      "source": "이데일리",
+      "link": "https://www.edaily.co.kr/News/Read?newsId=03975366645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+      "created": "2026-12-11T09:56:00.000Z"
+    },
+    {
+      "cat": "IP·개인정보",
+      "title": "삼성 기술 빼돌려 89억 투자 유치…대형로펌 前 대표 기소",
       "source": "sedaily.com",
-      "link": "https://www.sedaily.com/article/20125330?ref=naver",
-      "created": "2026-12-10T08:47:00.000Z"
+      "link": "https://www.sedaily.com/article/20125812?ref=naver",
+      "created": "2026-12-11T09:55:00.000Z"
+    },
+    {
+      "cat": "M&A",
+      "title": "[이슈 직썰] 구글 고정밀 지도 반출…국회서 안보 공백·플랫폼 종속 우...",
+      "source": "ziksir.com",
+      "link": "https://www.ziksir.com/news/articleView.html?idxno=156754",
+      "created": "2026-12-11T09:54:00.000Z"
+    },
+    {
+      "cat": "IP·개인정보",
+      "title": "삼성디스플레이는 특허 방어, 삼성전자는 1.27조 지분 인수…中 CSOT와 경...",
+      "source": "sateconomy.co.kr",
+      "link": "https://sateconomy.co.kr/news/view/1065605881000101",
+      "created": "2026-12-11T09:46:00.000Z"
     },
     {
       "cat": "노동",
-      "title": "'일하다 죽지 않는 세상'…故 김용균 노동자 8주기 추모제",
-      "source": "nocutnews.co.kr",
-      "link": "https://www.nocutnews.co.kr/news/6620235?utm_source=naver&utm_medium=article&utm_campaign=20261210174615",
-      "created": "2026-12-10T08:47:00.000Z"
+      "title": "적십자사 새 회장에 이재정 전 통일부 장관···보건의료노조, 인요한...",
+      "source": "경향신문",
+      "link": "https://www.khan.co.kr/article/202612111844001",
+      "created": "2026-12-11T09:44:00.000Z"
+    },
+    {
+      "cat": "M&A",
+      "title": "글로벌 보호무역 파고 넘은 AEO…기업당 연간 11억원 혜택",
+      "source": "joseilbo.com",
+      "link": "http://www.joseilbo.com/news/news_read.php?uid=581649&class=8&grp=",
+      "created": "2026-12-11T09:39:00.000Z"
+    },
+    {
+      "cat": "M&A",
+      "title": "[유통소식] KT&G, 취약계층에 연탄 5만장·김치 4만㎏ 지원",
+      "source": "4th.kr",
+      "link": "http://www.4th.kr/news/articleView.html?idxno=2124027",
+      "created": "2026-12-11T09:34:00.000Z"
     },
     {
       "cat": "노동",
-      "title": "고병수 대구시의원, 건설현장 재해예방 지원 조례 개정 추진",
-      "source": "dkilbo.com",
-      "link": "https://www.dkilbo.com/news/articleView.html?idxno=564121",
-      "created": "2026-12-10T08:47:00.000Z"
+      "title": "울산시설공단, 안전보건경영시스템 인증 유지",
+      "source": "metroseoul.co.kr",
+      "link": "https://www.metroseoul.co.kr/article/20261211500382",
+      "created": "2026-12-11T09:24:00.000Z"
     },
     {
       "cat": "노동",
-      "title": "음성 철골 공장서 H빔에 깔린 화물차 기사 숨져",
-      "source": "ccdailynews.com",
-      "link": "https://www.ccdailynews.com/news/articleView.html?idxno=2456057",
-      "created": "2026-12-10T08:46:00.000Z"
+      "title": "李대통령 인준 못 받은 인요한…적십자사 신임 회장에 이재정 전 장관",
+      "source": "중앙일보",
+      "link": "https://www.joongang.co.kr/article/25486819",
+      "created": "2026-12-11T09:19:00.000Z"
     },
     {
       "cat": "노동",
-      "title": "전북경진원, '소기업 혁신역량 강화사업 성과공유회'… 매출 17% 신장",
-      "source": "pressian.com",
-      "link": "https://www.pressian.com/pages/articles/2026121015500106495?utm_source=naver&utm_medium=search",
-      "created": "2026-12-10T08:45:00.000Z"
+      "title": "한화오션 원청노조, 금속노조 잔류… 탈퇴 안건 조합원 투표서 부결",
+      "source": "busan.com",
+      "link": "https://www.busan.com/view/busan/view.php?code=2026121118154179729",
+      "created": "2026-12-11T09:17:00.000Z"
+    },
+    {
+      "cat": "노동",
+      "title": "[신년특별인터뷰] 신상진 성남시장, '대한민국 기준, 성남' 주창...\"그 해...",
+      "source": "ilyoseoul.co.kr",
+      "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526379",
+      "created": "2026-12-11T09:14:00.000Z"
     },
     {
       "cat": "공정거래",
-      "title": "무신사vs올리브영 '입점 방해' 갈등 격화…K-뷰티 유통업계 진실공방",
-      "source": "getnews.co.kr",
-      "link": "https://www.getnews.co.kr/news/articleView.html?idxno=890317",
-      "created": "2026-12-10T08:44:00.000Z"
+      "title": "던킨, 차액가맹금 소송서 1심 승소…1조원 프랜차이즈 소송전 새 변수",
+      "source": "mydaily.co.kr",
+      "link": "https://www.mydaily.co.kr/page/view/2026121118093998892",
+      "created": "2026-12-11T09:10:00.000Z"
+    },
+    {
+      "cat": "M&A",
+      "title": "“유럽 진출, 입지보다 명확한 목표·전략부터”…스위스가 제시한 K-바...",
+      "source": "한겨레",
+      "link": "https://www.hani.co.kr/arti/hanihealth/pharm/1291670.html",
+      "created": "2026-12-11T09:10:00.000Z"
+    },
+    {
+      "cat": "부동산·건설",
+      "title": "빨라진 서울 정비사업, 지속적인 공급 위한 후속 조치 필요",
+      "source": "finomy.com",
+      "link": "http://www.finomy.com/news/articleView.html?idxno=268645",
+      "created": "2026-12-11T09:08:00.000Z"
+    },
+    {
+      "cat": "M&A",
+      "title": "[COMEUP 2026 글로벌 미디어 어워즈] 글로벌 미디어의 시선으로 본 K-스타...",
+      "source": "kr.aving.net",
+      "link": "https://kr.aving.net/news/articleView.html?idxno=1818093",
+      "created": "2026-12-11T09:06:00.000Z"
+    },
+    {
+      "cat": "노동",
+      "title": "김상욱 \"시내버스 적자 보전 연 1000억…교통공사 설립 불가피\"(종합)",
+      "source": "news1.kr",
+      "link": "https://www.news1.kr/local/ulsan/6384432",
+      "created": "2026-12-11T09:05:00.000Z"
+    },
+    {
+      "cat": "노동",
+      "title": "전주시, 경비노동자 부당해고 구제 성과로 장관 표창",
+      "source": "newsmaker.or.kr",
+      "link": "http://www.newsmaker.or.kr/news/articleView.html?idxno=187439",
+      "created": "2026-12-11T09:04:00.000Z"
+    },
+    {
+      "cat": "M&A",
+      "title": "[우준호의 협상의 기술] 구글의 230억 달러를 거절할 수 있었던 이유",
+      "source": "venturesquare.net",
+      "link": "https://www.venturesquare.net/1136558/",
+      "created": "2026-12-11T09:00:00.000Z"
+    },
+    {
+      "cat": "시사",
+      "title": "코스피 5.36% 급락 마감…삼성전자·SK하이닉스 하락",
+      "source": "vegannews.co.kr",
+      "link": "https://www.vegannews.co.kr/news/article.html?no=420249",
+      "created": "2026-12-11T09:00:00.000Z"
+    },
+    {
+      "cat": "시사",
+      "title": "성인 85% \"돈 때문에 아쉬웠다\"…내년 최대 기대는 '투자수익 27%'",
+      "source": "ppss.kr",
+      "link": "https://www.ppss.kr/news/articleView.html?idxno=326228",
+      "created": "2026-12-11T09:00:00.000Z"
+    },
+    {
+      "cat": "노동",
+      "title": "김상욱 시장 \"울산 대중교통 위기…욕 먹어도 교통공사 설립이 답\"",
+      "source": "news1.kr",
+      "link": "https://www.news1.kr/local/ulsan/6384375",
+      "created": "2026-12-11T08:58:00.000Z"
+    },
+    {
+      "cat": "노동",
+      "title": "인요한 인준 무산된 적십자사, 이재정 신임 회장 선출",
+      "source": "docdocdoc.co.kr",
+      "link": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045414",
+      "created": "2026-12-11T08:52:00.000Z"
+    },
+    {
+      "cat": "시사",
+      "title": "수출 83% 뛰었는데 '검은 금요일'…AI 호황의 역설",
+      "source": "mstoday.co.kr",
+      "link": "https://www.mstoday.co.kr/news/articleView.html?idxno=200771",
+      "created": "2026-12-11T08:46:00.000Z"
     },
     {
       "cat": "공정거래",
-      "title": "[단독] \"왜 뷰티에 손 대냐\"…올영-무신사 2년 전 그날 '공방'",
+      "title": "배달앱 알레르기 정보 누가 관리하나…플랫폼 3사 방식 제각각",
+      "source": "zdnet.co.kr",
+      "link": "https://zdnet.co.kr/view/?no=20261211171222",
+      "created": "2026-12-11T08:44:00.000Z"
+    },
+    {
+      "cat": "M&A",
+      "title": "\"한 번 열린 빗장, 잠그기 어려워\"…구글 고정밀 지도 반출, 통제 필요",
+      "source": "mt.co.kr",
+      "link": "https://www.mt.co.kr/tech/2026/12/11/2026121117223424580",
+      "created": "2026-12-11T08:42:00.000Z"
+    },
+    {
+      "cat": "M&A",
+      "title": "특허 만료 앞두고… 빅파마 M&A 속도",
+      "source": "조선일보",
+      "link": "https://health.chosun.com/site/data/html_dir/2026/12/11/2026121102197.html",
+      "created": "2026-12-11T08:42:00.000Z"
+    },
+    {
+      "cat": "M&A",
+      "title": "[금융 새로운 리더십-③] 함영주 전략·강성묵 실행…은행·증권 시너지...",
+      "source": "pointdaily.co.kr",
+      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329679",
+      "created": "2026-12-11T08:40:00.000Z"
+    },
+    {
+      "cat": "부동산·건설",
+      "title": "[단독] 압구정3구역 시공사 현대건설, 조합원과 땅 소송서 1심 패소",
+      "source": "조선일보",
+      "link": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/11/Y6TZ6KCTKNFRTPA2R7WE5NZ2VU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "created": "2026-12-11T08:40:00.000Z"
+    },
+    {
+      "cat": "공정거래",
+      "title": "[뉴스락 특별기획] '진짜 5G' 시대 열렸다...통신사별 속도는 제각각",
+      "source": "newslock.co.kr",
+      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142368",
+      "created": "2026-12-11T08:38:00.000Z"
+    },
+    {
+      "cat": "공정거래",
+      "title": "출범 10년 만에 단독체제 KB증권…강진두, '성장·내부통제·AX' 시험대",
+      "source": "wikileaks-kr.org",
+      "link": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196210",
+      "created": "2026-12-11T08:38:00.000Z"
+    },
+    {
+      "cat": "공정거래",
+      "title": "입점 공방서 고객 쟁탈전으로…무신사와 올리브영 '뷰티 전쟁' 확전",
+      "source": "industrynews.co.kr",
+      "link": "https://www.industrynews.co.kr/news/articleView.html?idxno=91365",
+      "created": "2026-12-11T08:38:00.000Z"
+    },
+    {
+      "cat": "조세",
+      "title": "한종협 “농축협 예치금 추가 이자 과세 방침 철회하라”",
+      "source": "nongmin.com",
+      "link": "https://www.nongmin.com/article/20261211500493",
+      "created": "2026-12-11T08:35:00.000Z"
+    },
+    {
+      "cat": "IP·개인정보",
+      "title": "훔친 '삼성 반도체 기술' 중국에 넘어갈 뻔… 대형로펌 전 대표 구속기...",
+      "source": "hankookilbo.com",
+      "link": "https://www.hankookilbo.com/news/article/A2026121115350005191?did=NA",
+      "created": "2026-12-11T08:35:00.000Z"
+    },
+    {
+      "cat": "IP·개인정보",
+      "title": "[단독] 미국 음향기술 특허분쟁 휘말린 삼성전자, 재심사 청구하며 반격",
+      "source": "ilyo.co.kr",
+      "link": "https://ilyo.co.kr/?ac=article_view&entry_id=514047",
+      "created": "2026-12-11T08:34:00.000Z"
+    },
+    {
+      "cat": "공정거래",
+      "title": "뷰티 왕좌 놓고 격돌한 올리브영 vs 무신사… '입점 방해' 의혹에 공정경...",
+      "source": "ilyoseoul.co.kr",
+      "link": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526375",
+      "created": "2026-12-11T08:30:00.000Z"
+    },
+    {
+      "cat": "공정거래",
+      "title": "공정위, 아디다스 대리점법 위반 적발…과징금 2억5500만원 부과",
+      "source": "newslock.co.kr",
+      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142374",
+      "created": "2026-12-11T08:26:00.000Z"
+    },
+    {
+      "cat": "공정거래",
+      "title": "던킨 점주 차액가맹금 1심 패소…'묵시적 합의' 인정",
+      "source": "newsprime.co.kr",
+      "link": "http://www.newsprime.co.kr/news/article.html?no=758949",
+      "created": "2026-12-11T08:20:00.000Z"
+    },
+    {
+      "cat": "IP·개인정보",
+      "title": "미국선 유효성분, 유럽선 첨가제…알테오젠 키트루다SC '추가 보호' 길 ...",
+      "source": "newsway.co.kr",
+      "link": "https://www.newsway.co.kr/news/view?ud=2026121111224059159",
+      "created": "2026-12-11T08:10:00.000Z"
+    },
+    {
+      "cat": "조세",
+      "title": "조세심판원, 5대분야 개혁성과 진단한다…28일 심포지엄 개최",
+      "source": "tfmedia.co.kr",
+      "link": "https://www.tfmedia.co.kr/news/article.html?no=209687",
+      "created": "2026-12-11T08:02:00.000Z"
+    },
+    {
+      "cat": "부동산·건설",
+      "title": "[진단] 붕괴 기억 딛고 2년 연속 4조 원 넘어…IPARK현대, 신뢰 회복 어...",
+      "source": "economytalk.kr",
+      "link": "https://www.economytalk.kr/news/articleView.html?idxno=425845",
+      "created": "2026-12-11T07:56:00.000Z"
+    },
+    {
+      "cat": "IP·개인정보",
+      "title": "산업부, AI 해킹·스마트안경 등 신종 기술유출 위협 대응 민·관 간담회...",
+      "source": "widedaily.com",
+      "link": "https://www.widedaily.com/news/articleView.html?idxno=306281",
+      "created": "2026-12-11T07:52:00.000Z"
+    },
+    {
+      "cat": "IP·개인정보",
+      "title": "‘매출 10%’ 과징금에도 해킹 사고 잇따라… 보안업계 “세제 혜택·기...",
+      "source": "조선일보",
+      "link": "https://biz.chosun.com/it-science/ict/2026/12/11/MGU4TGBJ7BDZRPU3DWAZE6RFA4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+      "created": "2026-12-11T07:45:00.000Z"
+    },
+    {
+      "cat": "조세",
+      "title": "\"내가 종부세 대상자라고?\"…깜짝 놀라 메일 열었더니 [머니팁]",
       "source": "한국경제",
-      "link": "https://www.hankyung.com/article/202612102512i",
-      "created": "2026-12-10T08:30:00.000Z"
+      "link": "https://www.hankyung.com/article/202612114876v",
+      "created": "2026-12-11T07:44:00.000Z"
     },
     {
-      "cat": "노동",
-      "title": "우아한청년들·한국교통안전공단, '2026 라이더 도로안전 시민점검단 시...",
-      "source": "ttlnews.com",
-      "link": "http://www.ttlnews.com/news/articleView.html?idxno=3171334",
-      "created": "2026-12-10T08:28:00.000Z"
+      "cat": "IP·개인정보",
+      "title": "\"과태료 물고 말자\"던 안일한 보안 투자, AI 해킹 시대엔 '국가 마비' 부...",
+      "source": "lawtalknews.co.kr",
+      "link": "https://lawtalknews.co.kr/article/CY3E41SIP1KC",
+      "created": "2026-12-11T07:40:00.000Z"
     },
     {
-      "cat": "노동",
-      "title": "애인 겁탈한 경찰에 맞선 대학생이 끌려간 곳",
-      "source": "ohmynews.com",
-      "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003287375&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-      "created": "2026-12-10T08:21:00.000Z"
+      "cat": "공정거래",
+      "title": "아디다스코리아, 대리점 줄폐업에도 상품 주문 통제... 7년 가까이 불공...",
+      "source": "thefirstmedia.net",
+      "link": "http://www.thefirstmedia.net/news/articleView.html?idxno=216275",
+      "created": "2026-12-11T07:30:00.000Z"
+    },
+    {
+      "cat": "공정거래",
+      "title": "\"지금 갈아타영\" 저격…내용증명 이어 '노이즈 마케팅' 나선 무신사",
+      "source": "mhj21.com",
+      "link": "https://www.mhj21.com/news/articleView.html?idxno=255246",
+      "created": "2026-12-11T07:28:00.000Z"
+    },
+    {
+      "cat": "IP·개인정보",
+      "title": "삼성·세메스 ‘국가 핵심 반도체 기술’ 빼돌린 대형 로펌 전 대표 재...",
+      "source": "한겨레",
+      "link": "https://www.hani.co.kr/arti/society/society_general/1291636.html",
+      "created": "2026-12-11T07:24:00.000Z"
+    },
+    {
+      "cat": "IP·개인정보",
+      "title": "산업부, 기술유출 신종 위협에 민·관 공동 대응",
+      "source": "조선일보",
+      "link": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190228.html",
+      "created": "2026-12-11T07:20:00.000Z"
+    },
+    {
+      "cat": "공정거래",
+      "title": "던킨 차액가맹금 소송 승소…프랜차이즈 업계 한숨 돌려",
+      "source": "fnnews.com",
+      "link": "https://www.fnnews.com/news/202612111612205647",
+      "created": "2026-12-11T07:18:00.000Z"
+    },
+    {
+      "cat": "공정거래",
+      "title": "'최희문 유임' 메리츠금융, '최연소' 한정원 부사장 승진에 담긴 의미는",
+      "source": "newsfreezone.co.kr",
+      "link": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=724070",
+      "created": "2026-12-11T07:14:00.000Z"
+    },
+    {
+      "cat": "조세",
+      "title": "'1위 굳히기' 나선 현대건설…잠실 장미 띄웠지만 '자문료 수사' 발목",
+      "source": "pointdaily.co.kr",
+      "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329682",
+      "created": "2026-12-11T07:12:00.000Z"
+    },
+    {
+      "cat": "IP·개인정보",
+      "title": "[조이시티 리스크] 조성원 체제, 풋볼2 매칭 오류… 프리스타일2 글로벌...",
+      "source": "newsclaim.co.kr",
+      "link": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086553",
+      "created": "2026-12-11T07:12:00.000Z"
+    },
+    {
+      "cat": "부동산·건설",
+      "title": "[단독] 부동산원, ‘주택정책지원단’ 운영…성북·안양 전역 정비사업...",
+      "source": "ekn.kr",
+      "link": "https://www.ekn.kr/web/view.php?key=20261211023272060",
+      "created": "2026-12-11T06:14:00.000Z"
+    },
+    {
+      "cat": "부동산·건설",
+      "title": "제11기 정비사업 실무 아카데미 20, 21강 | \"사소한 절차 누락이 소송 리...",
+      "source": "arunews.com",
+      "link": "https://www.arunews.com/news/articleView.html?idxno=70645",
+      "created": "2026-12-11T05:54:00.000Z"
+    },
+    {
+      "cat": "조세",
+      "title": "국세청, 2025 부가가치세 세무조사로 6563억 부과",
+      "source": "intn.co.kr",
+      "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000907",
+      "created": "2026-12-11T04:52:00.000Z"
+    },
+    {
+      "cat": "조세",
+      "title": "국세청, 외국계 ‘한국다우케미칼’ 비정기 세무조사…역외거래·이전가...",
+      "source": "tfmedia.co.kr",
+      "link": "https://www.tfmedia.co.kr/news/article.html?no=209669",
+      "created": "2026-12-11T04:28:00.000Z"
+    },
+    {
+      "cat": "조세",
+      "title": "국세청, 5년간 고소득사업자 세무조사로 2조481억 부과",
+      "source": "intn.co.kr",
+      "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000905",
+      "created": "2026-12-11T04:22:00.000Z"
+    },
+    {
+      "cat": "조세",
+      "title": "연말 국세청 고위직 임박…안덕수 청장 '조직안정'·'쇄신' 선택에 관심",
+      "source": "intn.co.kr",
+      "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000904",
+      "created": "2026-12-11T04:18:00.000Z"
+    },
+    {
+      "cat": "부동산·건설",
+      "title": "압구정아파트지구 특별계획구역2 재건축조합 매도청구 및 명도소송 법무...",
+      "source": "arunews.com",
+      "link": "https://www.arunews.com/news/articleView.html?idxno=70628",
+      "created": "2026-12-11T03:52:00.000Z"
+    },
+    {
+      "cat": "조세",
+      "title": "무신사, 올리브영에 내용증명 발송…'K뷰티 전쟁' 본격화",
+      "source": "bizhankook.com",
+      "link": "https://bizhankook.com/articles/musinsa-olive-young-conflict.html",
+      "created": "2026-12-11T02:24:00.000Z"
+    },
+    {
+      "cat": "부동산·건설",
+      "title": "부작용·흠결 가득한 재건축초과이익환수…문제점과 개선방안은",
+      "source": "housingherald.co.kr",
+      "link": "https://www.housingherald.co.kr/news/articleView.html?idxno=63659",
+      "created": "2026-12-11T02:22:00.000Z"
+    },
+    {
+      "cat": "부동산·건설",
+      "title": "\"딸 유학비 필요해\" 거짓말로 돈 빌렸지만… 대법 \"사기 단정 못해\"",
+      "source": "hankookilbo.com",
+      "link": "https://www.hankookilbo.com/news/article/A2026121110130003500?did=NA",
+      "created": "2026-12-11T02:18:00.000Z"
+    },
+    {
+      "cat": "조세",
+      "title": "4대 금융지주 새판 짜는데…농협은 '강호동 리스크' 2028년까지 안고 가...",
+      "source": "ppss.kr",
+      "link": "https://www.ppss.kr/news/articleView.html?idxno=325003",
+      "created": "2026-12-11T01:16:00.000Z"
+    },
+    {
+      "cat": "조세",
+      "title": "[단독] 메가스터디, 현직 교사 103명에 문항 출제비 지급…조세심판원,...",
+      "source": "fieldnews.kr",
+      "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33816",
+      "created": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "cat": "조세",
+      "title": "[인터뷰] '세법 잘 아는 변호사', '법 잘 아는 세무사'…납세자 '온리 원...",
+      "source": "intn.co.kr",
+      "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000869",
+      "created": "2026-12-11T00:00:00.000Z"
+    },
+    {
+      "cat": "부동산·건설",
+      "title": "\"건설공사 하자 배상금, 하도급사에 무조건 전가 못해\"",
+      "source": "koscaj.com",
+      "link": "https://www.koscaj.com/news/articleView.html?idxno=327935",
+      "created": "2026-12-10T22:00:00.000Z"
+    },
+    {
+      "cat": "부동산·건설",
+      "title": "강릉시 '재정부담'에 재개발 해법 막막",
+      "source": "kado.net",
+      "link": "https://www.kado.net/news/articleView.html?idxno=2090680",
+      "created": "2026-12-10T15:06:00.000Z"
+    },
+    {
+      "cat": "부동산·건설",
+      "title": "'헌정사상 초유' 대법원장 탄핵소추안 국회 통과… 법조계 \"사법권 독립...",
+      "source": "대한변협",
+      "link": "https://news.koreanbar.or.kr/news/articleView.html?idxno=36370",
+      "created": "2026-12-10T10:24:00.000Z"
     },
     {
       "cat": "부동산·건설",
@@ -576,272 +842,6 @@
       "source": "한국경제",
       "link": "https://www.hankyung.com/article/2026121026001",
       "created": "2026-12-10T08:21:00.000Z"
-    },
-    {
-      "cat": "IP·개인정보",
-      "title": "'K디스커버리' 악용 우려에도 … 정부 \"2028년 도입\"",
-      "source": "매일경제",
-      "link": "https://www.mk.co.kr/article/12231190",
-      "created": "2026-12-10T08:18:00.000Z"
-    },
-    {
-      "cat": "공정거래",
-      "title": "크라운제과, “싸게 팔면 납품 중단” 온라인 대리점에 최저가 강요…공...",
-      "source": "digitalchosun.dizzo.com",
-      "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/10/2026121080129.html",
-      "created": "2026-12-10T08:14:00.000Z"
-    },
-    {
-      "cat": "공정거래",
-      "title": "크라운제과, 온라인 판매 과자 최저가 강제… 과징금 9800만원",
-      "source": "todayeconomic.com",
-      "link": "https://www.todayeconomic.com/news/article.html?no=33221",
-      "created": "2026-12-10T08:14:00.000Z"
-    },
-    {
-      "cat": "공정거래",
-      "title": "대한항공-공정위, 합병조건 불이행 이행강제금소송서 설전",
-      "source": "newslock.co.kr",
-      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142295",
-      "created": "2026-12-10T08:12:00.000Z"
-    },
-    {
-      "cat": "조세",
-      "title": "끝나지 않는 현대건설 압수수색…중수청, 옛 힐튼 개발 자문료 수사",
-      "source": "조선일보",
-      "link": "https://realty.chosun.com/site/data/html_dir/2026/12/10/2026121002728.html",
-      "created": "2026-12-10T08:10:00.000Z"
-    },
-    {
-      "cat": "공정거래",
-      "title": "반발에도 종잇값 올리는 제지업계…적자에 물러설 곳 없다",
-      "source": "daily.hankooki.com",
-      "link": "https://daily.hankooki.com/news/articleView.html?idxno=1434350",
-      "created": "2026-12-10T08:06:00.000Z"
-    },
-    {
-      "cat": "IP·개인정보",
-      "title": "교사 개인정보 45만건 유출 '아이스크림미디어'에 과징금 17.2억",
-      "source": "newsworks.co.kr",
-      "link": "https://www.newsworks.co.kr/news/articleView.html?idxno=906295",
-      "created": "2026-12-10T08:04:00.000Z"
-    },
-    {
-      "cat": "공정거래",
-      "title": "무신사는 왜 올리브영을 저격하나…K-뷰티 ‘유통 패권’ 전쟁 서막 [이...",
-      "source": "ekn.kr",
-      "link": "https://www.ekn.kr/web/view.php?key=20261210027531449",
-      "created": "2026-12-10T08:00:00.000Z"
-    },
-    {
-      "cat": "조세",
-      "title": "충남북부상의, 대전지방국세청장 초청 기업인 간담회 개최",
-      "source": "dynews.co.kr",
-      "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878002",
-      "created": "2026-12-10T07:50:00.000Z"
-    },
-    {
-      "cat": "부동산·건설",
-      "title": "영업정지 20개월 변수…IPARK현대산업개발 재건축 사업장 '비상'",
-      "source": "mediaus.co.kr",
-      "link": "https://www.mediaus.co.kr/news/articleView.html?idxno=319510",
-      "created": "2026-12-10T07:44:00.000Z"
-    },
-    {
-      "cat": "IP·개인정보",
-      "title": "\"또 뚫렸다\"…개인정보 노출에 소비자 '허탈'",
-      "source": "asiatime.co.kr",
-      "link": "https://www.asiatime.co.kr/article/20261210500409",
-      "created": "2026-12-10T07:40:00.000Z"
-    },
-    {
-      "cat": "IP·개인정보",
-      "title": "쿠팡만의 문제였나? 6000억대 과징금 이후 정보유출 대란 [뉴스Q]",
-      "source": "newsq.co.kr",
-      "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501279",
-      "created": "2026-12-10T07:38:00.000Z"
-    },
-    {
-      "cat": "IP·개인정보",
-      "title": "[배종찬의 보안 빅데이터] 고객 신뢰 무참히 날려버린 페이코 해킹 사태",
-      "source": "boannews.com",
-      "link": "https://www.boannews.com/news/articleView.html?idxno=147913",
-      "created": "2026-12-10T07:38:00.000Z"
-    },
-    {
-      "cat": "IP·개인정보",
-      "title": "지재처, 내년 지식재산 ‘분쟁’ 대응에 658억원 투입",
-      "source": "seoul.co.kr",
-      "link": "https://www.seoul.co.kr/news/publicnews/2026/12/10/20261210500222?wlog_tag3=naver",
-      "created": "2026-12-10T07:31:00.000Z"
-    },
-    {
-      "cat": "IP·개인정보",
-      "title": "호주 청소년 SNS 규제 1년…틱톡에 첫 과태료 부과",
-      "source": "newstree.kr",
-      "link": "https://www.newstree.kr/article/view/ntr202612100013",
-      "created": "2026-12-10T07:18:00.000Z"
-    },
-    {
-      "cat": "IP·개인정보",
-      "title": "[크로스보더 법무] 해외 파트너사와의 갈등, 국제 중재로 해결하기",
-      "source": "bloter.net",
-      "link": "https://www.bloter.net/news/articleView.html?idxno=680940",
-      "created": "2026-12-10T07:18:00.000Z"
-    },
-    {
-      "cat": "IP·개인정보",
-      "title": "퇴사 후 전 직장 '마사지 기법' 도용해 창업…30대 벌금 900만원",
-      "source": "jnilbo.com",
-      "link": "https://www.jnilbo.com/news/articleView.html?idxno=90000092153",
-      "created": "2026-12-10T07:16:00.000Z"
-    },
-    {
-      "cat": "IP·개인정보",
-      "title": "[Biz&Law] 삼성전자, 5년 전 끝낸 '녹스' 특허분쟁 재점화…美 합의무효...",
-      "source": "the-biz.co.kr",
-      "link": "http://www.the-biz.co.kr/news/articleView.html?idxno=733222",
-      "created": "2026-12-10T07:08:00.000Z"
-    },
-    {
-      "cat": "조세",
-      "title": "[펜타곤의 택스노트] 증여세에서 공제된 보증금 채무, 취득세에서 인정...",
-      "source": "tfmedia.co.kr",
-      "link": "https://www.tfmedia.co.kr/news/article.html?no=209643",
-      "created": "2026-12-10T07:02:00.000Z"
-    },
-    {
-      "cat": "조세",
-      "title": "개발지역 탈세 혐의 84명 적발…알박기·골목길 쪼개기 국세청 조사",
-      "source": "dailypop.kr",
-      "link": "http://www.dailypop.kr/news/articleView.html?idxno=105604",
-      "created": "2026-12-10T06:30:00.000Z"
-    },
-    {
-      "cat": "조세",
-      "title": "\"탈세자만 부각하면 성실납세 흔들린다\"…국세청 자진납부 통계 공개 촉...",
-      "source": "intn.co.kr",
-      "link": "https://www.intn.co.kr/news/articleView.html?idxno=3000879",
-      "created": "2026-12-10T05:26:00.000Z"
-    },
-    {
-      "cat": "조세",
-      "title": "\"현장 겸직 인력도 R&D 공제를\"… 충남북부상공회의소, 국세청과 간담회",
-      "source": "jbnews.com",
-      "link": "https://www.jbnews.com/news/articleView.html?idxno=1518063",
-      "created": "2026-12-10T05:26:00.000Z"
-    },
-    {
-      "cat": "조세",
-      "title": "국세청, 농협중앙회 '예치금 추가이자' 5천억 과세 예고",
-      "source": "amnews.co.kr",
-      "link": "http://www.amnews.co.kr/news/articleView.html?idxno=76096",
-      "created": "2026-12-10T05:16:00.000Z"
-    },
-    {
-      "cat": "조세",
-      "title": "결산 전 가지급금, 올해 안에 정리해야 하는 이유",
-      "source": "taxtimes.co.kr",
-      "link": "https://www.taxtimes.co.kr/news/article.html?no=278190",
-      "created": "2026-12-10T05:06:00.000Z"
-    },
-    {
-      "cat": "부동산·건설",
-      "title": "법원 제동에도 폭주... 수라갯벌 파괴 멈춰라",
-      "source": "ohmynews.com",
-      "link": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293112&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
-      "created": "2026-12-10T05:01:00.000Z"
-    },
-    {
-      "cat": "조세",
-      "title": "한준호 배우자 영농일수, 농협엔 '90일' 국회엔 '30일'… 자경·무허가 ...",
-      "source": "thepublic.kr",
-      "link": "https://www.thepublic.kr/news/articleView.html?idxno=330850",
-      "created": "2026-12-10T04:12:00.000Z"
-    },
-    {
-      "cat": "조세",
-      "title": "국세청, 알박기·기획부동산 등 84명 세무조사",
-      "source": "naeil.com",
-      "link": "https://www.naeil.com/news/read/611830?ref=naver",
-      "created": "2026-12-10T04:04:00.000Z"
-    },
-    {
-      "cat": "부동산·건설",
-      "title": "대선제분 ‘건물 매각 거부’…“58억원 배상”",
-      "source": "naeil.com",
-      "link": "https://www.naeil.com/news/read/611906?ref=naver",
-      "created": "2026-12-10T04:02:00.000Z"
-    },
-    {
-      "cat": "조세",
-      "title": "“세액공제가 어렵습니다” 충남북부상의, 대전지방국세청 초청 기업인...",
-      "source": "seoul.co.kr",
-      "link": "https://www.seoul.co.kr/news/economy/2026/12/10/20261210500088?wlog_tag3=naver",
-      "created": "2026-12-10T02:10:00.000Z"
-    },
-    {
-      "cat": "조세",
-      "title": "[단독] 서울국세청 국제거래조사국, 한국다우케미칼 비정기 세무조사 -...",
-      "source": "fieldnews.kr",
-      "link": "http://www.fieldnews.kr/news/articleView.html?idxno=33793",
-      "created": "2026-12-10T01:52:00.000Z"
-    },
-    {
-      "cat": "부동산·건설",
-      "title": "[핀포인트] [포스코이앤씨] 건축서 2228억 벌었다…플랜트 이익률 0.5%",
-      "source": "news.dealsitetv.com",
-      "link": "https://news.dealsitetv.com/articles/179813",
-      "created": "2026-12-10T00:02:00.000Z"
-    },
-    {
-      "cat": "부동산·건설",
-      "title": "‘토지 알박기’로 100억 벌고, 골목길 쪼개 팔고…84명 탈세 세무조사",
-      "source": "이데일리",
-      "link": "https://www.edaily.co.kr/News/Read?newsId=02968406645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-      "created": "2026-12-09T03:02:00.000Z"
-    },
-    {
-      "cat": "부동산·건설",
-      "title": "[현장] 아파트 입주 5년 넘었는데…고덕주공6단지 상가 독자 재건축 어...",
-      "source": "bizhankook.com",
-      "link": "https://bizhankook.com/articles/godeok-complex-6-apartments-excluded.html",
-      "created": "2026-12-09T02:28:00.000Z"
-    },
-    {
-      "cat": "부동산·건설",
-      "title": "[김영두 칼럼] 일본 맨션관리에서 본 우리 아파트 관리(3): 아파트도 관...",
-      "source": "aptn.co.kr",
-      "link": "https://www.aptn.co.kr/news/articleView.html?idxno=113481",
-      "created": "2026-12-09T01:44:00.000Z"
-    },
-    {
-      "cat": "부동산·건설",
-      "title": "재건축초과이익환수 포비아…\"부담금 때문에 집 빼앗긴다\" 공포 확산",
-      "source": "housingherald.co.kr",
-      "link": "https://www.housingherald.co.kr/news/articleView.html?idxno=63658",
-      "created": "2026-12-09T01:36:00.000Z"
-    },
-    {
-      "cat": "부동산·건설",
-      "title": "롯데건설, 주례롯데캐슬골드스마트 하자소송 일부 패소…\"25억 내야\"",
-      "source": "newslock.co.kr",
-      "link": "http://www.newslock.co.kr/news/articleView.html?idxno=142077",
-      "created": "2026-12-09T01:18:00.000Z"
-    },
-    {
-      "cat": "부동산·건설",
-      "title": "김정애 서울시의원 “정비사업 시민교육 확대·홍보 강화해야…세입자...",
-      "source": "megaeconomy.co.kr",
-      "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065571388127171",
-      "created": "2026-12-09T00:08:00.000Z"
-    },
-    {
-      "cat": "부동산·건설",
-      "title": "\"버티면 돈을 더 받는다?\"… 부천 재건축 상가 갈등에 던지는 고덕자이...",
-      "source": "job-post.co.kr",
-      "link": "https://www.job-post.co.kr/news/articleView.html?idxno=243897",
-      "created": "2026-12-08T23:26:00.000Z"
     }
   ]
 }
