@@ -1,9 +1,25 @@
 {
-  "updated": "2026-12-30T01:55:43.647Z",
+  "updated": "2026-12-31T01:45:16.493Z",
   "source": "대한변협 공지사항",
   "items": [
     {
       "id": 1,
+      "org": "대한변협",
+      "title": "사무국 신규직원 채용_영상 콘텐츠 기획ㆍ제작 PD 채용 공고",
+      "deadline": null,
+      "link": "https://www.koreanbar.or.kr/pages/news/view.asp?teamcode=&category=&page=1&seq=15760&types=1&searchtype=&searchstr=",
+      "created": "2026-12-31"
+    },
+    {
+      "id": 2,
+      "org": "대한변협",
+      "title": "2027년 대한변호사협회 공식 유튜브 채널 영상 콘텐츠 제작 및 유튜브 운영지원 용역 입찰 공고",
+      "deadline": null,
+      "link": "https://www.koreanbar.or.kr/pages/news/view.asp?teamcode=&category=&page=1&seq=15759&types=1&searchtype=&searchstr=",
+      "created": "2026-12-30"
+    },
+    {
+      "id": 3,
       "org": "대한변협",
       "title": "[근로복지공단] '산재보상 대리인' 모집 안내",
       "deadline": null,
@@ -11,7 +27,7 @@
       "created": "2026-12-29"
     },
     {
-      "id": 2,
+      "id": 4,
       "org": "대한변협",
       "title": "[연수팀] 「2026년 변호사 윤리연수」 신청 안내",
       "deadline": null,
@@ -19,7 +35,7 @@
       "created": "2026-12-17"
     },
     {
-      "id": 3,
+      "id": 5,
       "org": "대한변협",
       "title": "[대한변협] 「2027년 제1기 Business & Legal English」 과정 신청안내",
       "deadline": null,
@@ -27,28 +43,12 @@
       "created": "2026-12-08"
     },
     {
-      "id": 4,
+      "id": 6,
       "org": "대한변협",
       "title": "[연수팀] 제522기 「교통사고·손해배상」 특별연수 신청안내",
       "deadline": null,
       "link": "https://www.koreanbar.or.kr/pages/news/view.asp?teamcode=&category=&page=1&seq=15725&types=1&searchtype=&searchstr=",
       "created": "2026-12-07"
-    },
-    {
-      "id": 5,
-      "org": "대한변협",
-      "title": "[연수팀] 「형사사법개편에 따른 변화된 수사 실무」 특강 신청안내 [현장 강의 및 웨비나(Zoom)병행]",
-      "deadline": null,
-      "link": "https://www.koreanbar.or.kr/pages/news/view.asp?teamcode=&category=&page=1&seq=15724&types=1&searchtype=&searchstr=",
-      "created": "2026-12-07"
-    },
-    {
-      "id": 6,
-      "org": "대한변협",
-      "title": "[연수팀] 제521기 「보전처분」 특별연수 신청안내",
-      "deadline": null,
-      "link": "https://www.koreanbar.or.kr/pages/news/view.asp?teamcode=&category=&page=1&seq=15706&types=1&searchtype=&searchstr=",
-      "created": "2026-12-01"
     }
   ]
 }
